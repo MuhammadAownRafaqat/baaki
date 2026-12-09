@@ -1,6 +1,6 @@
 # Baaki
 
-Baaki (Urdu: "the balance left") is an Android app for small shopkeepers in
+Baaki (Urdu: "the balance left") is an Android app for shopkeepers in
 Pakistan who give goods on credit (udhaar). It tracks who owes what, shows the
 total money owed, marks overdue customers, records payments, and opens WhatsApp
 with a ready-written reminder. All data stays on the phone. The app works fully
