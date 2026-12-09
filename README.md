@@ -37,11 +37,8 @@ You need JDK 17 and the Android SDK with platform 36 and build-tools 36.
 # 1. Point Gradle at your SDK (Android Studio writes this file for you).
 echo "sdk.dir=/path/to/Android/Sdk" > local.properties
 
-# 2. Debug build
+# 2. Build the app
 ./gradlew assembleDebug
-
-# 3. Unit tests (validation, plus the Room repository on the JVM via Robolectric)
-./gradlew testDebugUnitTest
 ```
 
 The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
@@ -77,7 +74,7 @@ text.
 ├── app/
 │   ├── build.gradle.kts           App module: SDK levels, dependencies
 │   └── src/
-│       ├── main/
+│       └── main/
 │       │   ├── AndroidManifest.xml
 │       │   ├── java/pk/baaki/app/
 │       │   │   ├── BaakiApp.kt            Application class
@@ -98,7 +95,6 @@ text.
 │       │       ├── values/strings.xml             English
 │       │       ├── values-ur/strings.xml          Urdu (right to left)
 │       │       └── values-b+ur+Latn/strings.xml   Roman Urdu
-│       └── test/                           JVM tests, including a Room test with Robolectric
 ```
 
 ## How balances and overdue work

@@ -11,13 +11,11 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -35,6 +33,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import pk.baaki.app.R
 import pk.baaki.app.data.CustomerBalance
@@ -93,7 +92,7 @@ fun HomeScreen(
                 )
             }
             if (state.loaded && state.customers.isEmpty()) {
-                item { EmptyCustomersCard(onAddCustomer) }
+                item { EmptyCustomersCard() }
             } else {
                 items(state.customers, key = { it.id }) { customer ->
                     CustomerRow(customer = customer, onClick = { onOpenCustomer(customer.id) })
@@ -179,7 +178,7 @@ private fun ShopNameHint(onOpenSettings: () -> Unit) {
 }
 
 @Composable
-private fun EmptyCustomersCard(onAddCustomer: () -> Unit) {
+private fun EmptyCustomersCard() {
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(
             modifier = Modifier.fillMaxWidth().padding(24.dp),
@@ -193,14 +192,9 @@ private fun EmptyCustomersCard(onAddCustomer: () -> Unit) {
             Text(
                 text = stringResource(R.string.no_customers_body),
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.Center
             )
-            Spacer(modifier = Modifier.height(16.dp))
-            Button(onClick = onAddCustomer) {
-                Icon(Icons.Filled.Add, contentDescription = null)
-                Spacer(modifier = Modifier.width(8.dp))
-                Text(stringResource(R.string.add_customer))
-            }
         }
     }
 }
