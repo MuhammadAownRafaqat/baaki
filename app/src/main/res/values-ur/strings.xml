@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">باقی</string>
+
+    <!-- Home -->
+    <string name="total_owed">آپ کا کل بقایا</string>
+    <string name="overdue_customers">میعاد گزر جانے والے گاہک</string>
+    <string name="recovered_this_month">اس مہینے وصولی</string>
+    <string name="customers">گاہک</string>
+    <string name="no_customers_title">ابھی کوئی گاہک نہیں</string>
+    <string name="no_customers_body">اُدھار کا حساب شروع کرنے کے لیے پہلا گاہک شامل کریں۔</string>
+    <string name="add_customer">گاہک شامل کریں</string>
+    <string name="shop_name_hint">اپنی دکان کا نام لکھیں تاکہ یاد دہانی کا پیغام تیار رہے۔</string>
+    <string name="open_settings">ترتیبات کھولیں</string>
+    <string name="overdue">میعاد گزری</string>
+    <string name="settled">حساب صاف</string>
+    <string name="no_phone">فون نمبر نہیں</string>
+
+    <!-- Customer detail -->
+    <string name="balance">بقایا</string>
+    <string name="send_reminder">یاد دہانی بھیجیں</string>
+    <string name="add_due">اُدھار شامل کریں</string>
+    <string name="record_payment">ادائیگی درج کریں</string>
+    <string name="dues">اُدھار</string>
+    <string name="payments">موصولہ ادائیگیاں</string>
+    <string name="no_dues">ابھی کوئی اُدھار درج نہیں۔</string>
+    <string name="no_payments">ابھی کوئی ادائیگی موصول نہیں ہوئی۔</string>
+    <string name="given_on">دیا گیا: %1$s</string>
+    <string name="due_on">میعاد: %1$s</string>
+    <string name="no_due_date">کوئی میعاد نہیں</string>
+    <string name="no_whatsapp">اس فون پر واٹس ایپ نہیں کھل سکتا۔</string>
+    <string name="part_amount">%1$s از %2$s</string>
+
+    <!-- Forms -->
+    <string name="customer_name">گاہک کا نام</string>
+    <string name="phone_number">فون نمبر</string>
+    <string name="phone_helper">03xxxxxxxxx یا +923xxxxxxxxx</string>
+    <string name="note_optional">نوٹ (اختیاری)</string>
+    <string name="amount">رقم</string>
+    <string name="amount_helper">روپوں میں، پورے نمبر</string>
+    <string name="date_given">دینے کی تاریخ</string>
+    <string name="due_date_optional">میعاد کی تاریخ (اختیاری)</string>
+    <string name="change_date">تاریخ بدلیں</string>
+    <string name="remove_due_date">میعاد ہٹائیں</string>
+    <string name="save">محفوظ کریں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="ok">ٹھیک ہے</string>
+    <string name="back">واپس</string>
+    <string name="error_name_required">گاہک کا نام لکھیں۔</string>
+    <string name="error_phone_invalid">درست پاکستانی موبائل نمبر لکھیں۔</string>
+    <string name="error_amount_invalid">صفر سے زیادہ رقم لکھیں۔</string>
+    <string name="error_due_before_given">میعاد کی تاریخ دینے کی تاریخ سے پہلے ہے۔</string>
+    <string name="new_customer">نیا گاہک</string>
+    <string name="new_due">نیا اُدھار</string>
+    <string name="new_payment">ادائیگی موصول</string>
+    <string name="for_customer">%1$s کے لیے</string>
+    <string name="payment_date">وصولی کی تاریخ</string>
+
+    <!-- Settings -->
+    <string name="settings">ترتیبات</string>
+    <string name="shop_name">دکان کا نام</string>
+    <string name="shop_name_helper">یہ نام واٹس ایپ یاد دہانی میں آتا ہے۔</string>
+    <string name="language">زبان</string>
+    <string name="english">English</string>
+    <string name="urdu">اردو</string>
+    <string name="roman_urdu">رومن اردو</string>
+
+    <!-- Reminder -->
+    <string name="reminder_message">السلام علیکم %1$s،\n\n%2$s کی طرف سے یاد دہانی۔ آپ کا بقایا %3$s روپے ہے۔ براہ کرم سہولت کے مطابق ادائیگی کر دیں۔\n\nشکریہ۔</string>
+    <string name="shop_name_fallback">باقی</string>
+
+    <!-- Money -->
+    <string name="money">%1$s روپے</string>
+</resources>
